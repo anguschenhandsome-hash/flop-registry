@@ -1,0 +1,9 @@
+{
+  "account": "5GjrS95wEq1jiYdVjc4Xw1Nuyssc35y4YN1UR4hBwLovF5VD",
+  "endpoint": "https://falcon-h100.falcon-h100.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3978",
+    "https://github.com/flop-labs/network/issues/3958"
+  ]
+}

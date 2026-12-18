@@ -1,4 +1,9 @@
 {
   "account": "5HVRysNb26utkZhGae9Z4PXAVBBgakcn9CzT9x72RgumHiEK",
-  "endpoint": "https://m61.mn.brilliantnodes.com"
+  "endpoint": "https://m61.mn.brilliantnodes.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3411#issuecomment-7821378049",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7835903592"
+  ]
 }
